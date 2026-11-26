@@ -16,4 +16,8 @@ Stefano Fantoni
 4
 Valeria Verdi
 1 4.3
+<<<<<<< HEAD
 4 3.3
+=======
+4 3.3
+>>>>>>> 2221663e12a322b8ae308a2bfa22aca39dbbb730
