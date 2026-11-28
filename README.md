@@ -34,8 +34,10 @@
 ├── 📁 Lezione11 - (Collezioni)/               # Collezioni
 ├── 📁 Lezione12 - (JCF con tipi generici)/    # JCF con tipi generici
 ├── 📁 Lezione13 - (Generici)/                 # Generici
+├── 📁 Lezione14 - Lambda/
 ├── 📁 Lezione 14 - (Lambda)/
 ├── 📁 Lezione 15 - (Stream API)/
+├── 📁 ristorante/
 ├── 📁 simulazioni_primo_parziale/
 ├── 📁 simulazioni_secondo_parziale/
 ├── 📁 TEORIA/
