@@ -13,6 +13,19 @@ public class Veicolo {
         this.costo = costo;
     }
 
+    // per punto 5 
+    public double getCodice(){
+        return codice;
+    }
+
+    // per punto 4
+    public double getCosto(){
+        return costo;
+    }
+    public String getTarga(){
+        return targa;
+    }
+
     public String toString() {
         return String.format("%20s %4d %20s %20s %4.2f", targa, codice, modello, marca, costo);
     }
