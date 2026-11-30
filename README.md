@@ -37,6 +37,7 @@
 ├── 📁 Lezione14 - Lambda/
 ├── 📁 Lezione 14 - (Lambda)/
 ├── 📁 Lezione 15 - (Stream API)/
+├── 📁 progetto/
 ├── 📁 ristorante/
 ├── 📁 simulazioni_primo_parziale/
 ├── 📁 simulazioni_secondo_parziale/
