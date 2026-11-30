@@ -1,0 +1,109 @@
+/* Sfondo generale con gradiente scuro */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #1e293b);
+    -fx-font-family: "Segoe UI", "Inter", "Arial", sans-serif;
+}
+
+/* Barra dei menu superiore */
+.menu-bar {
+    -fx-background-color: rgba(15, 23, 42, 0.95);
+    -fx-border-color: rgba(148, 163, 184, 0.15);
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 4 10 4 10;
+}
+
+.menu-bar .label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.menu:hover, .menu:showing {
+    -fx-background-color: #334155;
+    -fx-background-radius: 6;
+}
+
+.context-menu {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 8;
+    -fx-border-color: #334155;
+    -fx-border-radius: 8;
+    -fx-padding: 5;
+}
+
+.menu-item .label {
+    -fx-text-fill: #f1f5f9;
+}
+
+.menu-item:focused {
+    -fx-background-color: #3b82f6;
+    -fx-background-radius: 5;
+}
+
+/* Card centrale effetto vetro */
+.card-container {
+    -fx-background-color: rgba(30, 41, 59, 0.75);
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(148, 163, 184, 0.2);
+    -fx-border-radius: 20;
+    -fx-border-width: 1;
+    -fx-padding: 30 40 30 40;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 25, 0.2, 0, 10);
+}
+
+/* Titolo e sottotitolo */
+.title-label {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 12px;
+}
+
+/* Badge dello stato animazione */
+.status-badge {
+    -fx-background-color: rgba(15, 23, 42, 0.8);
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(148, 163, 184, 0.25);
+    -fx-border-radius: 20;
+    -fx-padding: 6 16 6 16;
+}
+
+.mytext {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-fill: #38bdf8;
+}
+
+/* Pulsanti moderni */
+.btn-primary {
+    -fx-background-color: linear-gradient(to right, #3b82f6, #06b6d4);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 10;
+    -fx-padding: 8 20 8 20;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: linear-gradient(to right, #2563eb, #0891b2);
+    -fx-effect: dropshadow(gaussian, rgba(56, 189, 248, 0.4), 12, 0.3, 0, 0);
+}
+
+.btn-secondary {
+    -fx-background-color: #334155;
+    -fx-text-fill: #e2e8f0;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-background-radius: 10;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #475569;
+}

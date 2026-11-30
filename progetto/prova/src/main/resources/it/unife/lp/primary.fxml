@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="it.unife.lp.PrimaryController">
+
+    <!-- Barra dei menu fissata in alto -->
+    <top>
+        <MenuBar>
+            <menus>
+                <Menu text="File">
+                    <items>
+                        <MenuItem text="Nuovo" onAction="#handleNuovo" />
+                        <MenuItem text="Apri..." onAction="#handleApri" />
+                        <SeparatorMenuItem />
+                        <MenuItem text="Esci" onAction="#handleEsci" />
+                    </items>
+                </Menu>
+                <Menu text="Modifica">
+                    <items>
+                        <MenuItem text="Copia" onAction="#handleCopia" />
+                        <MenuItem text="Incolla" onAction="#handleIncolla" />
+                    </items>
+                </Menu>
+                <Menu text="Aiuto">
+                    <items>
+                        <MenuItem text="Informazioni" onAction="#handleInfo" />
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </top>
+
+    <!-- Contenuto principale della schermata -->
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="Contenuto della finestra" />
+        </VBox>
+    </center>
+
+</BorderPane>
