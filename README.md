@@ -25,6 +25,7 @@ Testo scritto da te nel commit progetto
 
 <!-- TREE_START -->
 <pre><code>Linguaggi-di-programmazione-e-laboratorio/
+├── 📁 es_STREAM_API/
 ├── 📁 ESAMI RISOLTI/
 ├── 📁 esercitazioni/
 ├── 📁 Lezione1 - (Hello e primi es)/          # Hello World e lettura numero da tastiera
