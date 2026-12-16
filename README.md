@@ -1,9 +1,4 @@
-<<<<<<< HEAD
-Testo presente su GitHub
-=======
-Testo scritto da te nel commit progetto
->>>>>>> 21d7230 (progetto)
-<<<<<<< HEAD
+
 <div align="center">
   <h1>📚 Linguaggi di Programmazione e Laboratorio</h1>
   <p><b>Raccolta di esercitazioni guidate, lezioni di laboratorio e tutorati</b></p>
